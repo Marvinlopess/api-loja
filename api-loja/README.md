@@ -1,19 +1,14 @@
 # API da Loja com carrinho
-
-API REST da loja virtual com cadastro, login, catálogo, carrinho, formas de pagamento e compras. Feita com Node.js, Express, SQLite (`node:sqlite`) e JWT.
-
 ## Integrantes
 
-- NOME DO INTEGRANTE 1
-- NOME DO INTEGRANTE 2
+- Marvin Kauan Lizzi Lopes
+- Matheus Benvenuti Machado
 
 ## API publicada
 
-https://SEU-SERVICO.onrender.com
+https://api-loja-202z.onrender.com
 
 ## Como rodar
-
-Precisa do Node.js `22.13` ou mais novo.
 
 1. Instale as dependências:
 
@@ -27,7 +22,7 @@ Precisa do Node.js `22.13` ou mais novo.
    cp .env.example .env
    ```
 
-   Abra o `.env` e troque o valor do `JWT_SECRET` por uma frase longa e secreta. O `.env` não vai pro GitHub.
+   Abra o `.env` e troque o valor do `JWT_SECRET` por uma frase longa e secreta.
 
 3. Inicie a API:
 
@@ -39,10 +34,6 @@ Precisa do Node.js `22.13` ou mais novo.
 
 ## Rotas
 
-Menos as quatro rotas abertas, todas pedem o cabeçalho `Authorization: Bearer <token>`.
-
-| Método | Rota | Corpo (JSON) | O que faz | Sucesso |
-| --- | --- | --- | --- | --- |
 | GET | `/` e `/status` | — | Confere se a API tá no ar (aberta) | 200 |
 | POST | `/usuarios` | `{ "nome", "email", "senha" }` | Cria a conta (aberta) | 201 |
 | POST | `/login` | `{ "email", "senha" }` | Faz login e devolve o token (aberta) | 200 |
